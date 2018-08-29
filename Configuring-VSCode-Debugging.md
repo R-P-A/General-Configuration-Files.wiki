@@ -1,6 +1,6 @@
 # Configuring VSCode Debugging
 
-## C
+## C Language
 First install extensions:
 * C/C++
 * C++ Intellisense
