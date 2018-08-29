@@ -1,6 +1,4 @@
-# Configuring VSCode Debugging
-
-## C Language
+# C Language
 ### Configuring Compilation
 Press 'Ctrl + shift + B' on windows/linux to “Configure Task Runner”.
 
